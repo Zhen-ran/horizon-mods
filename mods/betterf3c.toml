@@ -28,7 +28,7 @@ published = "2026-12-31"
 game = "26.4.1"
 file = "betterf3c.hmod"
 sha256 = "3ea8747229d2638ff3f2fbb35ca299ceb830a80c0123e3baf0155c587e10c9b8"
-changelog = "Rebuilt for Horizon Nightly 2026-12-31 (b7fad5b) with a valid uses.json game-code listing, so the launcher includes it on that build instead of leaving the Dec-30 package out. No behaviour change from 26.3.0.")
+changelog = "Rebuilt for Horizon Nightly 2026-12-31 (b7fad5b) with a valid uses.json game-code listing, so the launcher includes it on that build instead of leaving the Dec-30 package out. No behaviour change from 26.3.0."
 
 [[versions]]
 version = "26.3.0"
